@@ -1,0 +1,8 @@
+[
+  { "id": "D-101", "name": "Marcus Reyes", "phone": "(+1) ••• ••• 0114", "avatarUrl": null, "vehicleId": "V-101", "shiftStart": "06:00", "shiftEnd": "16:00" },
+  { "id": "D-102", "name": "Aaliyah Bennett", "phone": "(+1) ••• ••• 7782", "avatarUrl": null, "vehicleId": "V-102", "shiftStart": "07:00", "shiftEnd": "17:00" },
+  { "id": "D-103", "name": "Diego Sanchez", "phone": "(+1) ••• ••• 4419", "avatarUrl": null, "vehicleId": "V-103", "shiftStart": "05:00", "shiftEnd": "15:00" },
+  { "id": "D-104", "name": "Priya Nair", "phone": "(+1) ••• ••• 2098", "avatarUrl": null, "vehicleId": "V-104", "shiftStart": "08:00", "shiftEnd": "18:00" },
+  { "id": "D-105", "name": "Tom Whitfield", "phone": "(+1) ••• ••• 6650", "avatarUrl": null, "vehicleId": "V-105", "shiftStart": "09:00", "shiftEnd": "19:00" },
+  { "id": "D-106", "name": "Sofia Kowalski", "phone": "(+1) ••• ••• 3307", "avatarUrl": null, "vehicleId": "V-108", "shiftStart": "06:00", "shiftEnd": "14:00" }
+]

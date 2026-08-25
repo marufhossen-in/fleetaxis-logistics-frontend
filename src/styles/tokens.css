@@ -1,0 +1,113 @@
+/* ════════════════════════════════════════════════════════════════════
+   FLEETAXIS — Design Token Sheet · FA-FE-2026-001
+   data-theme attribute controls the active palette (no flash on load)
+   ════════════════════════════════════════════════════════════════════ */
+
+:root,
+[data-theme='light'] {
+  --bg-primary: #f7f7f5; /* Matte White workspace */
+  --bg-surface: #ffffff;
+  --bg-secondary: #f1f3f6;
+  --bg-elevated: #ffffff;
+
+  --text-primary: #080a0f; /* Deep Black */
+  --text-secondary: #596273;
+  --text-muted: #87909e;
+
+  --border: #e2e6ec;
+  --border-strong: #d9dee6;
+
+  --accent: #2563eb; /* Royal Blue — operational signal */
+  --accent-hover: #1d4ed8;
+  --accent-second: #3b82f6;
+  --accent-soft: #eff6ff;
+
+  --success: #16a34a;
+  --warning: #d97706;
+  --error: #dc2626;
+  --info: #2563eb;
+
+  /* Vehicle / shipment status — drive StatusPill, markers, filter tabs */
+  --status-active: #4fd6a0;
+  --status-idle: #5ec6ff;
+  --status-maintenance: #e2ae4e;
+  --status-offline: #5f6c84;
+  --ship-pending: #5ec6ff;
+  --ship-transit: #e2ae4e;
+  --ship-delayed: #f0708a;
+  --ship-delivered: #4fd6a0;
+  --ship-failed: #f0708a;
+  --geofence-fill: rgba(79, 214, 160, 0.08);
+  --geofence-line: rgba(79, 214, 160, 0.5);
+  --route-line: rgba(94, 198, 255, 0.7);
+
+  --shadow-base: 0 4px 20px rgba(8, 10, 15, 0.06);
+  --shadow-elevated: 0 12px 40px rgba(8, 10, 15, 0.08);
+}
+
+[data-theme='dark'] {
+  --bg-primary: #080a0f; /* Deep Black command center */
+  --bg-surface: #0d1016;
+  --bg-secondary: #11141a;
+  --bg-elevated: #171b23;
+
+  --text-primary: #f7f7f5; /* Matte White information */
+  --text-secondary: #a7afbc;
+  --text-muted: #727b89;
+
+  --border: #252b35;
+  --border-strong: #303744;
+
+  --accent: #3b82f6;
+  --accent-soft: #172554;
+  --accent-hover: #60a5fa;
+  --accent-second: #60a5fa;
+
+  --status-active: #4fd6a0;
+  --status-idle: #5ec6ff;
+  --status-maintenance: #e2ae4e;
+  --status-offline: #5f6c84;
+  --ship-pending: #5ec6ff;
+  --ship-transit: #e2ae4e;
+  --ship-delayed: #f0708a;
+  --ship-delivered: #4fd6a0;
+  --ship-failed: #f0708a;
+  --geofence-fill: rgba(79, 214, 160, 0.1);
+  --geofence-line: rgba(79, 214, 160, 0.45);
+  --route-line: rgba(94, 198, 255, 0.6);
+
+  --shadow-base: none;
+  --shadow-elevated: 0 4px 24px rgba(0, 0, 0, 0.5);
+}
+
+:root {
+  --font-sans: 'Inter', 'Geist', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', monospace;
+
+  /* Radius — enterprise minimal · max default 12px */
+  --r-none: 0px;
+  --r-xs: 4px;
+  --r-sm: 6px;
+  --r-md: 8px;
+  --r-lg: 10px;
+  --r-xl: 12px;
+
+  /* 8px spacing scale */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 20px;
+  --sp-6: 24px;
+  --sp-8: 32px;
+  --sp-10: 40px;
+  --sp-12: 48px;
+  --sp-16: 64px;
+  --sp-20: 80px;
+  --sp-24: 96px;
+
+  /* Map geometry */
+  --marker-size: 14px;
+  --marker-ring: 22px;
+  --panel-w: 340px;
+}

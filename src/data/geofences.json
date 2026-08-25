@@ -1,0 +1,6 @@
+[
+  { "id": "GF-1", "name": "Central Depot", "kind": "depot", "center": { "lat": 41.88, "lng": -87.64 }, "radiusM": 650 },
+  { "id": "GF-2", "name": "North Intermodal", "kind": "depot", "center": { "lat": 41.905, "lng": -87.71 }, "radiusM": 520 },
+  { "id": "GF-3", "name": "West Delivery Zone", "kind": "delivery-zone", "center": { "lat": 41.78, "lng": -87.76 }, "radiusM": 820 },
+  { "id": "GF-4", "name": "East Delivery Zone", "kind": "delivery-zone", "center": { "lat": 41.82, "lng": -87.56 }, "radiusM": 740 }
+]

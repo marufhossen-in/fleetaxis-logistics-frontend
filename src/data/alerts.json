@@ -1,0 +1,10 @@
+[
+  { "id": "AL-1", "kind": "delay", "severity": "critical", "vehicleId": "V-103", "shipmentId": "SHP-1043", "message": "SHP-1043 running 42 min behind schedule on I-90 corridor", "at": "2026-08-22T09:14:00Z", "acked": false },
+  { "id": "AL-2", "kind": "geofence-exit", "severity": "warning", "vehicleId": "V-101", "shipmentId": "SHP-1041", "message": "V-101 departed Central Depot geofence outside approved window", "at": "2026-08-22T08:47:00Z", "acked": false },
+  { "id": "AL-3", "kind": "idle", "severity": "info", "vehicleId": "V-105", "shipmentId": null, "message": "V-105 idle for 26 min at North Intermodal — no movement detected", "at": "2026-08-22T08:31:00Z", "acked": false },
+  { "id": "AL-4", "kind": "maintenance-due", "severity": "warning", "vehicleId": "V-107", "shipmentId": null, "message": "V-107 exceeded maintenance interval by 770 mi — service required", "at": "2026-08-22T07:55:00Z", "acked": true },
+  { "id": "AL-5", "kind": "delay", "severity": "warning", "vehicleId": "V-102", "shipmentId": "SHP-1045", "message": "SHP-1045 ETA slipped 18 min due to congestion near West Zone", "at": "2026-08-22T09:02:00Z", "acked": false },
+  { "id": "AL-6", "kind": "geofence-exit", "severity": "info", "vehicleId": "V-104", "shipmentId": "SHP-1047", "message": "V-104 entered East Delivery Zone geofence", "at": "2026-08-22T08:58:00Z", "acked": true },
+  { "id": "AL-7", "kind": "idle", "severity": "warning", "vehicleId": "V-106", "shipmentId": null, "message": "V-106 unassigned and idle for 1h 12m — consider dispatch", "at": "2026-08-22T07:20:00Z", "acked": false },
+  { "id": "AL-8", "kind": "maintenance-due", "severity": "critical", "vehicleId": "V-108", "shipmentId": null, "message": "V-108 offline — telematics link lost for 14 min", "at": "2026-08-22T09:21:00Z", "acked": false }
+]

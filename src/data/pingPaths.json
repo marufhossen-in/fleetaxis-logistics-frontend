@@ -1,0 +1,54 @@
+[
+  {
+    "id": "V-101",
+    "points": [
+      { "lat": 41.872, "lng": -87.705, "speedKmh": 58 },
+      { "lat": 41.873, "lng": -87.67, "speedKmh": 62 },
+      { "lat": 41.87, "lng": -87.635, "speedKmh": 60 },
+      { "lat": 41.852, "lng": -87.61, "speedKmh": 55 },
+      { "lat": 41.838, "lng": -87.638, "speedKmh": 53 },
+      { "lat": 41.842, "lng": -87.685, "speedKmh": 57 },
+      { "lat": 41.858, "lng": -87.712, "speedKmh": 61 }
+    ]
+  },
+  {
+    "id": "V-102",
+    "points": [
+      { "lat": 41.895, "lng": -87.69, "speedKmh": 64 },
+      { "lat": 41.882, "lng": -87.665, "speedKmh": 59 },
+      { "lat": 41.866, "lng": -87.648, "speedKmh": 56 },
+      { "lat": 41.851, "lng": -87.67, "speedKmh": 54 },
+      { "lat": 41.862, "lng": -87.705, "speedKmh": 60 },
+      { "lat": 41.884, "lng": -87.715, "speedKmh": 63 }
+    ]
+  },
+  {
+    "id": "V-103",
+    "points": [
+      { "lat": 41.79, "lng": -87.74, "speedKmh": 50 },
+      { "lat": 41.81, "lng": -87.72, "speedKmh": 54 },
+      { "lat": 41.83, "lng": -87.69, "speedKmh": 58 },
+      { "lat": 41.84, "lng": -87.66, "speedKmh": 55 },
+      { "lat": 41.825, "lng": -87.635, "speedKmh": 52 },
+      { "lat": 41.805, "lng": -87.66, "speedKmh": 49 }
+    ]
+  },
+  {
+    "id": "V-104",
+    "points": [
+      { "lat": 41.815, "lng": -87.575, "speedKmh": 47 },
+      { "lat": 41.83, "lng": -87.59, "speedKmh": 51 },
+      { "lat": 41.85, "lng": -87.6, "speedKmh": 55 },
+      { "lat": 41.86, "lng": -87.585, "speedKmh": 53 },
+      { "lat": 41.845, "lng": -87.565, "speedKmh": 50 },
+      { "lat": 41.825, "lng": -87.555, "speedKmh": 48 }
+    ]
+  },
+  {
+    "id": "V-105",
+    "points": [
+      { "lat": 41.885, "lng": -87.638, "speedKmh": 0 },
+      { "lat": 41.8852, "lng": -87.6385, "speedKmh": 0 }
+    ]
+  }
+]

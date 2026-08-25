@@ -1,0 +1,10 @@
+[
+  { "id": "V-101", "plate": "FA-1041", "makeModel": "Freightliner Cascadia", "driverId": "D-101", "status": "active", "mileage": 184320, "maintenanceDueMiles": 192000 },
+  { "id": "V-102", "plate": "FA-1042", "makeModel": "Kenworth T680", "driverId": "D-102", "status": "active", "mileage": 98741, "maintenanceDueMiles": 105000 },
+  { "id": "V-103", "plate": "FA-1043", "makeModel": "Volvo VNL 760", "driverId": "D-103", "status": "active", "mileage": 245118, "maintenanceDueMiles": 250000 },
+  { "id": "V-104", "plate": "FA-1044", "makeModel": "Peterbilt 579", "driverId": "D-104", "status": "active", "mileage": 67230, "maintenanceDueMiles": 75000 },
+  { "id": "V-105", "plate": "FA-1045", "makeModel": "Mack Anthem", "driverId": "D-105", "status": "idle", "mileage": 312450, "maintenanceDueMiles": 320000 },
+  { "id": "V-106", "plate": "FA-1046", "makeModel": "International LT", "driverId": null, "status": "idle", "mileage": 154890, "maintenanceDueMiles": 160000 },
+  { "id": "V-107", "plate": "FA-1047", "makeModel": "Freightliner M2", "driverId": null, "status": "maintenance", "mileage": 288770, "maintenanceDueMiles": 288000 },
+  { "id": "V-108", "plate": "FA-1048", "makeModel": "Western Star 49X", "driverId": "D-106", "status": "offline", "mileage": 121004, "maintenanceDueMiles": 130000 }
+]

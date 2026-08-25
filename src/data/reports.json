@@ -1,0 +1,15 @@
+{
+  "utilization": [
+    { "day": "Mon", "vehicleId": "fleet", "activeHours": 142, "totalHours": 192 },
+    { "day": "Tue", "vehicleId": "fleet", "activeHours": 158, "totalHours": 192 },
+    { "day": "Wed", "vehicleId": "fleet", "activeHours": 131, "totalHours": 192 },
+    { "day": "Thu", "vehicleId": "fleet", "activeHours": 167, "totalHours": 192 },
+    { "day": "Fri", "vehicleId": "fleet", "activeHours": 176, "totalHours": 192 },
+    { "day": "Sat", "vehicleId": "fleet", "activeHours": 98, "totalHours": 144 },
+    { "day": "Sun", "vehicleId": "fleet", "activeHours": 64, "totalHours": 144 }
+  ],
+  "onTime": [
+    { "window": "7d", "onTimePct": 96.4, "avgDelayMin": 7, "deliveries": 1284 },
+    { "window": "30d", "onTimePct": 94.1, "avgDelayMin": 11, "deliveries": 5192 }
+  ]
+}
