@@ -15,6 +15,7 @@ const __dirname = path.dirname(__filename);
  * by the Playwright E2E suite.
  */
 export default defineConfig({
+  base: '/fleetaxis-logistics-frontend/',
   plugins: [react()],
   resolve: {
     alias: {
